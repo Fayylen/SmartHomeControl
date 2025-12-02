@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:background="?android:colorBackground"
+    android:orientation="horizontal"
+    android:padding="24dp"
+    tools:context=".main.InfoFragment">
+
+
+    <ImageView
+        android:id="@+id/imgLogoSmall"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:src="@drawable/ic_logo"
+        android:contentDescription="@string/app_name"
+        android:layout_marginEnd="24dp" />
+
+
+    <TextView
+        android:id="@+id/textInfo"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="SmartHome Control — приложение для управления умным домом. Разработал студент ДВГУПС группы БО941ПИА Стороженко Егор"
+        android:textSize="14sp"
+        android:textAlignment="viewStart"
+        android:textColor="?android:textColorPrimary"
+        android:lineSpacingExtra="4dp" />
+</LinearLayout>

@@ -1,0 +1,25 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+
+    <style name="Theme.AndroidLabs" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+
+
+        <item name="colorPrimary">@color/purple_200</item>
+        <item name="colorPrimaryVariant">#20006D</item>
+        <item name="colorOnPrimary">#20006D</item>
+        <item name="colorTopBar">@color/black</item>
+
+        <item name="android:statusBarColor">#20006D</item>
+        <item name="android:windowLightStatusBar">false</item>
+
+
+        <item name="colorSecondary">@color/purple_200</item>
+        <item name="colorSecondaryVariant">@color/purple_700</item>
+        <item name="colorOnSecondary">#20006D</item>
+
+        <item name="android:colorBackground">#343434</item>
+        <item name="android:textColor">#8E6FD9</item>
+
+    </style>
+
+</resources>
